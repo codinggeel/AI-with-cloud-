@@ -1,0 +1,57 @@
+1. College – Attendance Prediction
+Input → Student attendance records, class timings, past behavior, and subject difficulty
+Output → Predict whether a student is likely to attend or skip upcoming classesML models 
+         analyze past attendance trends and behavior patterns to identify students who are likely 
+        to be absent in the future
+
+2. College – Placement Prediction
+Input → Academic marks, technical skills, project experience, internships, and aptitude scores
+Output → Predict the chances of a student getting placed in a companyML learns from previous 
+         students’ data and identifies which combinations of skills and scores lead to 
+         successful placements
+
+3. Healthcare – Disease Prediction
+Input → Patient symptoms, age, medical history, lifestyle habits, and diagnostic test results
+Output → Predict the most probable disease or health condition affecting the patientML compares 
+         current patient data with historical medical records to detect patterns and suggest 
+         likely diagnoses
+
+4. Healthcare – Medicine Recommendation
+Input → Diagnosed disease, patient medical history, allergies, and previous treatments
+Output → Recommend the most effective medicines or treatment plans for the patientML 
+         analyzes large datasets of treatments and outcomes to suggest medicines that 
+         have worked well for similar patients
+
+5. Shopping – Product Recommendation System
+Input → User browsing history, past purchases, search queries, ratings, and preferences
+Output → Recommend products that the user is most likely to buy or be interested in ML 
+          identifies patterns in user behavior and compares them with similar users to 
+          provide personalized product suggestions
+
+6. Shopping – Dynamic Price Prediction
+Input → Product demand, season, competitor pricing, customer behavior, and historical prices
+Output → Predict the optimal price for a product to maximize profit and salesML models 
+         analyze market trends and demand patterns to adjust prices dynamically based 
+         on real-time conditions
+
+7. College – Student Performance Prediction
+Input → Attendance, assignment scores, internal marks, study habits, and participation
+Output → Predict final exam performance or grades of studentsML uses historical 
+         academic data to identify patterns that influence student success and forecast outcomes
+
+8. Healthcare – Hospital Readmission Prediction
+Input → Patient medical history, treatment details, hospital stay duration, and recovery status
+Output → Predict whether a patient is likely to be readmitted after dischargeML detects patterns
+         in past cases where patients returned to the hospital and helps prevent future readmissions
+
+9. Shopping – Customer Churn Prediction
+Input → Purchase frequency, browsing behavior, customer feedback, and engagement level
+Output → Predict whether a customer is likely to stop using the platform or service ,ML 
+         analyzes behavioral patterns to identify customers at risk and helps businesses 
+         take preventive actions
+
+10. College – Course Recommendation System
+Input → Student interests, past academic performance, strengths, and career goals
+Output → Suggest suitable courses or specializations for the studentML compares the 
+         student’s profile with similar successful profiles to recommend the most 
+         relevant academic paths

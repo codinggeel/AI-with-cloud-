@@ -1,0 +1,36 @@
+
+Problem Statement:
+  The goal of this project is to develop a machine learning model that can automatically 
+ detect whether a given message is spam or not. Spam messages often contain promotional,
+ misleading, or harmful content, and detecting them is important to protect users from 
+ fraud and unwanted communication. This system will help in filtering messages and 
+ improving user experience.
+
+Dataset:
+ The project will use the SMS Spam Dataset, which contains a large collection of labeled messages
+ categorized as either spam or non-spam (ham). Each message in the dataset is associated with a
+ label, making it suitable for supervised learning. The dataset provides real-world examples
+ that help the model learn patterns commonly found in spam messages.
+
+Algorithm:
+ The Naive Bayes algorithm is a probabilistic classifier based on Bayes’ Theorem. 
+ It assumes that the presence of each word in a message is independent of other words. 
+ The algorithm calculates the probability of a message being spam or not spam based on 
+ the frequency of words in each category.
+ During training, the model learns the probability of each word appearing in 
+ spam and non-spam messages. When a new message is given, the algorithm calculates 
+ the probability of the message belonging to each class and assigns it to the class
+ with the higher probability. This makes Naive Bayes very efficient and suitable for
+ text classification tasks like spam detection.
+
+Working Process:
+ First, the text data will be preprocessed by converting it to lowercase, removing 
+ punctuation, and eliminating unnecessary words. Then, techniques like Bag of Words
+ or TF-IDF will be used to convert text into numerical features. The selected algorithm 
+ will be trained on this data and tested to evaluate its performance.
+
+Expected Output:
+ The final output of the system will be a prediction that classifies a given message as 
+ either "Spam" or "Not Spam". The model should achieve good accuracy and be able to correctly
+ identify most spam messages while minimizing errors. This system can later be extended 
+ into real-world applications like email or SMS filtering systems.

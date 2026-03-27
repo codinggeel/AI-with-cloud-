@@ -1,0 +1,23 @@
+Features:
+ A spam detection system uses several important features to classify messages as spam or not spam. 
+ One key feature is the presence of specific keywords such as “free”, “win”, “offer”, or “urgent”, 
+ which are commonly found in spam messages. Another important feature is the number of links present
+ in a message, as spam messages often contain multiple suspicious or promotional links. The sender’s 
+ email address is also analyzed, since unknown or unusual email domains are more likely to be 
+ associated with spam. Additionally, the length of the message can be used as a feature, 
+ as spam messages may be either unusually short or excessively long with repeated promotional content.
+
+Data Needed:
+ To build an effective spam classifier, a large dataset containing both spam and non-spam (ham) 
+ messages is required. This dataset should include a variety of real-world messages such as 
+ emails or SMS texts that are already labeled as spam or not spam. Having diverse and balanced 
+ data helps the model learn different patterns and improves its accuracy. The more high-quality 
+ labeled data available, the better the model can distinguish between genuine and unwanted messages.
+
+Possible Mistakes:
+ One common mistake made by spam classifiers is a false positive, where a normal or important 
+ message is incorrectly marked as spam. This can cause users to miss important information.
+ Another possible mistake is a false negative, where a spam message is not detected and is 
+ delivered to the user’s inbox. This reduces the effectiveness of the system and may expose 
+ users to scams or unwanted content. Therefore, it is important to balance the model to 
+ minimize both types of errors.
